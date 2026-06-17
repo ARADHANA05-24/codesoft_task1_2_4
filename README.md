@@ -1,2 +1,24 @@
-# codesoft_task1_2_4
-Collection of AI internship tasks including Chatbot, Tic-Tac-Toe AI, and Recommendation System developed using Python.
+# Tic Tac Toe AI
+
+## Description
+A Tic Tac Toe game where a human plays against an AI agent.
+
+## Technology
+Python
+
+## AI Algorithm
+Minimax Algorithm
+
+## Features
+
+- Human vs Computer
+- Unbeatable AI
+- Game theory implementation
+- Decision making
+
+## Concepts Used
+
+- Artificial Intelligence
+- Search Algorithm
+- Minimax
+- Recursion
