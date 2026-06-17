@@ -1,24 +1,42 @@
-# Tic Tac Toe AI
+# 🤖 AI & Python Projects Collection
 
-## Description
-A Tic Tac Toe game where a human plays against an AI agent.
+This repository contains multiple beginner-friendly AI and Python projects.
 
-## Technology
-Python
+---
 
-## AI Algorithm
-Minimax Algorithm
+## 📌 Projects Included
 
-## Features
+### 1. 💬 Rule-Based Chatbot
+- A simple chatbot using Python
+- Responds using predefined rules
+- Concepts used:
+  - If-else statements
+  - Functions
+  - Pattern matching
 
-- Human vs Computer
-- Unbeatable AI
-- Game theory implementation
-- Decision making
+---
 
-## Concepts Used
+### 2. 🎬 Movie Recommendation System
+- Suggests movies based on user preferences
+- Uses:
+  - Pandas
+  - Scikit-learn
+- Concepts:
+  - Data processing
+  - Machine Learning basics
 
-- Artificial Intelligence
-- Search Algorithm
-- Minimax
-- Recursion
+---
+
+### 3. ❌⭕ Tic Tac Toe AI
+- Play Tic Tac Toe against AI
+- AI makes smart moves
+- Concepts:
+  - Game logic
+  - Decision making
+
+---
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- Scikit-learn
